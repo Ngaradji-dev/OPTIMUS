@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_profil"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <!-- Bandeau supérieur noir avec logo -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="#000000">
+
+        <ImageView
+            android:id="@+id/logo_optimus"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_centerInParent="true"
+            android:src="@drawable/logo_optimus"
+            android:contentDescription="Logo Optimus" />
+    </RelativeLayout>
+
+    <!-- Retour et titre -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/btn_retour"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Retour" />
+
+        <TextView
+            android:id="@+id/titre_profil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profil"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp" />
+    </LinearLayout>
+
+    <!-- Icône utilisateur -->
+    <ImageView
+        android:id="@+id/ic_utilisateur"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:src="@drawable/user_profil"
+        android:layout_marginTop="24dp" />
+
+    <!-- Nom utilisateur -->
+    <TextView
+        android:id="@+id/nom_utilisateur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KIMASSOUM Ngaradji"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp"
+        android:textColor="#000000" />
+
+    <!-- Ligne des trois icônes (paramètres, retour, notifications) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="3">
+
+        <ImageView
+            android:id="@+id/btn_settings"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_settings"
+            android:contentDescription="Paramètres"
+            android:layout_gravity="center"
+            android:padding="8dp" />
+
+        <ImageView
+            android:id="@+id/btn_logout"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_logout"
+            android:contentDescription="Déconnexion"
+            android:layout_gravity="center"
+            android:padding="8dp" />
+
+        <ImageView
+            android:id="@+id/btn_notifications"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_notifications"
+            android:contentDescription="Notifications"
+            android:layout_gravity="center"
+            android:padding="8dp" />
+    </LinearLayout>
+
+</LinearLayout>

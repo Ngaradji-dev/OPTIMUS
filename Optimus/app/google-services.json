@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "682699050827",
+    "firebase_url": "https://optimus-bc045-default-rtdb.firebaseio.com",
+    "project_id": "optimus-bc045",
+    "storage_bucket": "optimus-bc045.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682699050827:android:7527c5fccb1ecd84bf22ce",
+        "android_client_info": {
+          "package_name": "com.example.optimus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBULGWOYqV58afswSS7KjGe2uObJiIrmPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

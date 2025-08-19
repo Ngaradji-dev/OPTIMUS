@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/registerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".RegisterActivity">
+
+    <View
+        android:id="@+id/top_background"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:background="@drawable/top_curve_background_white_smoke"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="-180dp"
+        android:src="@drawable/optimus_bleue"
+        android:contentDescription="Logo Optimus"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toBottomOf="@id/top_background"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Flèche retour réduite et noire -->
+    <ImageView
+        android:id="@+id/user_backArrow"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/ic_arrow_back"
+        android:tint="#1b3065"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Titre principal -->
+    <TextView
+        android:id="@+id/titleRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gérer votre compte"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#1b3065"
+        android:layout_marginTop="80dp"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Sous-titre -->
+
+    <!-- Bouton Utilisateur avec icône -->
+    <TextView
+        android:id="@+id/subTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="Vous pouvez ajouter une catégorie si elle n'existe pas, puis créer une structure associée à cette catégorie."
+        android:textColor="#1b3065"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/titleRegister" />
+
+    <Button
+        android:id="@+id/btnUser"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Modifier mes informations"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:backgroundTint="#3a69f3"
+        android:textColor="@android:color/white"
+        android:drawableStart="@drawable/ic_user"
+        android:drawablePadding="12dp"
+        android:tint="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/subTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginHorizontal="48dp" />
+
+    <!-- Bouton Structure avec icône -->
+    <Button
+        android:id="@+id/btnStructure"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Gérer mes services"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:backgroundTint="#3a69f3"
+        android:textColor="@android:color/white"
+        android:drawableStart="@drawable/ic_structure"
+        android:drawablePadding="12dp"
+        android:tint="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/btnUser"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginHorizontal="48dp" />
+
+    <!-- Bouton Structure avec icône -->
+    <Button
+        android:id="@+id/AddCategorie"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Ajouter une catégorie"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:backgroundTint="#3a69f3"
+        android:textColor="@android:color/white"
+        android:drawableStart="@drawable/ic_structure"
+        android:drawablePadding="12dp"
+        android:tint="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/btnStructure"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:layout_marginHorizontal="48dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
